@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-20260310100517PTDDIH">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>6. Función inversa | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 1º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas I">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+<script>
+document.addEventListener('click', function(e) {
+    var v = e.target.closest('video.video-magico');
+    if (v) {
+        if (v.paused) v.play();
+        else v.pause();
+    }
+});
+</script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20260310100517PTDDIH" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Análisis I: Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="no-ch">1. Introducción</a>
+</li>
+<li> <a href="../html/2-funciones-exponenciales.html" class="no-ch">2. Funciones exponenciales</a>
+</li>
+<li> <a href="../html/3-funciones-logaritmicas.html" class="no-ch">3. Funciones logarítmicas</a>
+</li>
+<li> <a href="../html/4-funciones-trigonometricas.html" class="no-ch">4. Funciones trigonométricas</a>
+</li>
+<li> <a href="../html/5-composicion-de-funciones.html" class="no-ch">5. Composición de funciones</a>
+</li>
+<li class="active"> <a href="../html/6-funcion-inversa.html" class="active no-ch">6. Función inversa</a>
+</li>
+<li> <a href="../html/resumen.html" class="no-ch">Resumen</a>
+</li>
+</ul>
+</nav><main id="20260310100517PTDDIH" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</p></div>
+<div class="page-header"><h1 class="page-title">6. Función inversa</h1></div>
+</header><div id="page-content-20260310100517PTDDIH" class="page-content">
+<article id="20260310100517FPINBS" class="box no-header caja-comic">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233GMQBTT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233GMQBTT&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><table border="0" align="right">
+<tbody>
+<tr>
+<td style="border: 1px solid #ffffff;" align="center"></td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellpadding="10" style="width: 100.033%;">
+<tbody>
+<tr>
+<td style="width: 100.035%;">
+<p style="text-align: justify;">Antes de colgar el cartel de cerrado al laboratorio, quizás deberíamos devolver las cosas a su forma primitiva.</p>
+<p style="text-align: justify;">Si la base de todos nuestros experimentos era la variable independiente \(x\), ¿sería posible después de tantas composiciones volverla a su "identidad"?</p>
+<p style="text-align: justify;">Para ello debemos hacer una última mezcla...</p>
+<img src="../content/resources/20260306202233GMQBTT/cerrado.jpg" width="240" height="160" alt="" style="display: block; margin-left: auto; margin-right: auto;"></td>
+</tr>
+</tbody>
+</table><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517RZIAMR" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Funciones inversas</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233IMSYUB" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233IMSYUB&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><table border="0" cellpadding="15" style="width: 99.9703%; background-color: #d3fada;">
+<tbody>
+<tr>
+<td style="width: 99.9703%;">
+<p>Sean \(f(x)\) y \(g(x)\) dos funciones que cumplen que \[\color{green}{\boldsymbol{\left(g \circ f\right)(x)=\left(f \circ g\right)(x)=x}}\]</p>
+<p>Entonces decimos que \(\color{green}{\boldsymbol{f}}\)<strong><span style="color: #007932;"> y</span></strong> \(\color{green}{\boldsymbol{g}}\) <span style="color: #007932;"><strong>son inversas</strong>.</span></p>
+<p>A la función \(g\) la representaremos como \(f^{-1}\) y a la función composición la llamaremos <strong>identidad</strong>.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Gráficamente, una función es inversa de otra función cuando sus respectivas gráficas son inversas, es decir, son simétricas respecto de la bisectriz del primer y tercer cuadrante.&nbsp;</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517COMGFN" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Geogebra</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233CSFEQK" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233CSFEQK&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Observemos la siguiente escena de Geogebra, en ella aparecen dos funciones muy conocidas: \(f(x)=e^x\) y \(g(x)=\operatorname{ln}(x)\).</p>
+<p>Otra forma de averiguar que dos funciones son inversas es comprobando que si el punto \((a,b)\) pertenece a la gráfica de la primera función, entonces \((b,a)\) pertenecerá a la gráfica de la segunda.</p>
+<p style="text-align: center;"><iframe width="413" height="310" style="border: 0px;" scrolling="no" src="https://www.geogebra.org/material/iframe/id/vJyZtn9S/width/413/height/310/border/888888/rc/false/ai/false/sdz/true/smb/false/stb/false/stbh/true/ld/false/sri/true/at/auto"></iframe></p>
+<p>Esto nos indica que para calcular la inversa de una función, tenemos que despejar la variable independiente en función de la variable dependiente.</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517RIWGBW" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejemplo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233ZOYVAN" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233ZOYVAN&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Calculemos la función inversa de \(f(x)=3x+2\)</p>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación">
+            </div>
+            <div class="feedback js-feedback js-hidden"><div style="line-height: 1.6; font-family: sans-serif;">
+<p>Para hallar la función inversa de \(f(x) = 3x + 2\), seguiremos el proceso de despejar la variable independiente (\(x\)) en función de la dependiente (\(y\)):</p>
+<div style="margin-left: 20px; background-color: #f9f9f9; padding: 15px; border-radius: 5px;">
+<p><strong>Paso 1:</strong> Escribimos la función como una igualdad con \(y\):</p>
+<p style="text-align: center;">\(y = 3x + 2\)</p>
+<p><strong>Paso 2:</strong> Despejamos la variable \(x\). Primero restamos 2 en ambos lados:</p>
+<p style="text-align: center;">\(y - 2 = 3x\)</p>
+<p><strong>Paso 3:</strong> Pasamos el 3 dividiendo a todo el miembro izquierdo:</p>
+<p style="text-align: center;">\(x = \dfrac{y - 2}{3}\)</p>
+<p><strong>Paso 4:</strong> Intercambiamos las variables para expresar la función inversa en términos de \(x\):</p>
+<p style="text-align: center; font-size: 1.1em;">\[f^{-1}(x) = \frac{x - 2}{3}\]</p>
+</div>
+<p style="margin-top: 15px;">Geométricamente, la gráfica de \(f^{-1}(x)\) es la simétrica de \(f(x)\) respecto a la bisectriz del primer cuadrante (\(y = x\)).</p>
+</div>
+<p>Puedes ver un video con la solución: <a href="https://youtu.be/ryPxtjVD3p8?si=FNZ8u5rB4EU_EYZk" target="_blank" id="link_0" rel="noopener"><img src="../content/resources/20260306202233ZOYVAN/yutube.png" width="50" height="51" alt="" /></a></p></div><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517CZHOWZ" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_casopractico.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Caso práctico</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233PMSOHI" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233PMSOHI&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">¿Recuerdas el ejercicio resuelto de las bacterias que se reproducían por mitosis? Sí, aquellas que se dividían cada \(15\) minutos. En aquel ejercicio vimos que, el número de bacterias que había, pasado un tiempo, se podía expresar mediante la función \(f(x)=2^x\), donde \(x\) representaba los cuartos de hora que habían transcurrido desde el principio del día.</p>
+<p style="text-align: justify;">Nos preguntamos:</p>
+<ul class="lista-normal">
+<li style="text-align: justify;">
+<p>¿cuántos cuartos de hora habrán pasado si el número de bacterias que hay es \(32768\)?</p>
+</li>
+<li style="text-align: justify;">
+<p>¿Y, en el caso de que haya \(\boldsymbol{y}\) bacterias, cuántos cuartos de hora habrán transcurrido?</p>
+</li>
+<li style="text-align: justify;">
+<p>Por último, ¿cuál es la función inversa de \(f(x)\)?&nbsp;</p>
+</li>
+</ul>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación">
+            </div>
+            <div class="feedback js-feedback js-hidden"><ul class="lista-normal">
+<li style="text-align: justify;">
+<p>Para la primera pregunta tenemos que contestar a la siguiente cuestión: ¿cuánto vale \(x\) si \(f(x)=2^x=32768\)? Es decir, ¿a qué número hay que elevar \(2\) para obtener \(32768\)? Y eso no es más que \(\operatorname{log}_2 32768=15\).</p>
+</li>
+<li style="text-align: justify;">
+<p>La segunda cuestión es similar a la anterior, queremos saber cuánto vale \(x\) si \(f(x)=y\), es decir \(2^x =y\). Buscamos entonces a qué número hay que elevar \(2\) para obtener \(y\) bacterias. Es decir, el logaritmo en base \(2\) de \(y\): \(x=\operatorname{log}_2y\)</p>
+</li>
+<li style="text-align: justify;">
+<p>Y de lo anterior, deducimos la última pregunta. Si tenemos \(y\) bacterias, para saber los cuartos de horas transcurridos, lo que aplicamos es el logaritmo en base \(2\) de \(y\). Por tanto la función inversa de \(f(x)=2^x\) no es otra que \(f^{-1}(x)=\operatorname{log}_2 x\).</p>
+</li>
+</ul></div><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517XCBWIS" class="box no-header sin-nada">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233ZJUNXA" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233ZJUNXA&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Una vez que ya conoces el concepto de función inversa, nos vamos a detener en tres funciones especialmente importantes, que resultan ser las <strong>inversas de las funciones trigonométricas</strong> que hemos visto en apartados anteriores. Así, las funciones \(\operatorname{sen}x\), \(\operatorname{cos}x\) y \(\operatorname{tg} x\), tendrán sus funciones inversas, siempre y cuando tomemos el dominio adecuado para asegurarnos de que a cada valor de su dominio la función le asocia un único valor del recorrido.</p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="block-mwy1igot-4wq8fulyu" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Inversas de las funciones trigonométricas.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mwy1igot-rmwe76fhb" class="idevice_node text fx-verde" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mwy1igot-rmwe76fhb&quot;}">
+<div class="exe-text-template">
+    <style>
+body.exe-web-site .exe-content .fx-fondo-blanco .fx-C2,
+body.exe-single-page .exe-content .fx-fondo-blanco .fx-C2,
+body.exe-web-site .exe-content .fx-fondo-blanco .fx-tab-content,
+body.exe-single-page .exe-content .fx-fondo-blanco .fx-tab-content {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    /* Quita las barras y asteriscos de abajo si quieres un borde gris fino: */
+    /* border: 1px solid #e0e0e0 !important; */
+}
+</style>
+<p>Las <strong>inversas de las funciones trigonométricas</strong> , se nombran como \(\operatorname{arcsen}(x)\), \(\operatorname{arccos}(x)\) y \(\operatorname{arctg}(x)\):</p>
+<div class="exe-fx exe-tabs fx-fondo-blanco">
+<h2>\(\boldsymbol{f(x)=\operatorname{arcsen}(x)}\)</h2>
+<p style="text-align: center;"><img src="../content/resources/Gráfica matemática de curva roja en S.jpg" width="30%" height="75" alt="" /><br /></p>
+<p style="text-align: center;">Dominio: \( [-1,1]\)</p>
+<p style="text-align: center;">Recorrido: \( \left[ -\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\)</p>
+<h2>\(\boldsymbol{f(x)=\operatorname{arccos}(x)}\)</h2>
+<p><img src="../content/resources/Gráfica matemática de curva roja en S (1).jpg" width="30%" height="47" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+<p style="text-align: center;">Dominio: \( [-1,1]\)</p>
+<p style="text-align: center;">Recorrido: \( [0,\pi]\)</p>
+<h2>\(\boldsymbol{f(x)=\operatorname{arctg}(x)}\)</h2>
+<p><img src="../content/resources/Gráfica de arctangente en rojo.jpg" width="75%" height="26" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;">Dominio: \(\mathds{R}\)</p>
+<p style="text-align: center;">Recorrido: \( \left[ -\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\)</p>
+</div>
+<p><br /></p>
+<p>Es decir, si queremos calcular \(\operatorname{arccos}(x)\), estaríamos buscando un ángulo cuyo coseno fuera \(x\): \[\operatorname{arccos}(x)=\alpha \Longleftrightarrow \operatorname{cos}(\alpha )=x\]</p>
+</div>
+</div>
+</div>
+</article><article id="20260310100517RKRPGJ" class="box caja-postit">
+<header class="box-head no-icon">
+<h1 class="box-title">Curiosidad</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233XCTDRE" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233XCTDRE&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><table border="0" align="left" style="border-style: hidden;">
+<tbody>
+<tr>
+<td><img src="../content/resources/20260306202233XCTDRE/inversa.png" height="131" width="121"></td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;Debemos diferenciar entre el inverso de un número y la inversa de una función.</p>
+<p>En el primer caso si tenemos un número \(a\), su inverso es \(\dfrac{1}{a}\), mientras que si hablamos de la inversa de una función nos referimos a \(f^{-1}\), no a \(\dfrac{1}{f(x)}\).</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/5-composicion-de-funciones.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/resumen.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

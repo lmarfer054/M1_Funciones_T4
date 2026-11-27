@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-20260310100517CRBVQS">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>3. Funciones logarítmicas | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 1º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas I">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/complete/complete.js"></script><link rel="stylesheet" href="../idevices/complete/complete.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<script src="../libs/jquery-ui/jquery-ui.min.js"> </script>
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+<script>
+document.addEventListener('click', function(e) {
+    var v = e.target.closest('video.video-magico');
+    if (v) {
+        if (v.paused) v.play();
+        else v.pause();
+    }
+});
+</script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20260310100517CRBVQS" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Análisis I: Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="no-ch">1. Introducción</a>
+</li>
+<li> <a href="../html/2-funciones-exponenciales.html" class="no-ch">2. Funciones exponenciales</a>
+</li>
+<li class="active"> <a href="../html/3-funciones-logaritmicas.html" class="active no-ch">3. Funciones logarítmicas</a>
+</li>
+<li> <a href="../html/4-funciones-trigonometricas.html" class="no-ch">4. Funciones trigonométricas</a>
+</li>
+<li> <a href="../html/5-composicion-de-funciones.html" class="no-ch">5. Composición de funciones</a>
+</li>
+<li> <a href="../html/6-funcion-inversa.html" class="no-ch">6. Función inversa</a>
+</li>
+<li> <a href="../html/resumen.html" class="no-ch">Resumen</a>
+</li>
+</ul>
+</nav><main id="20260310100517CRBVQS" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</p></div>
+<div class="page-header"><h1 class="page-title">3. Funciones logarítmicas</h1></div>
+</header><div id="page-content-20260310100517CRBVQS" class="page-content">
+<article id="20260310100517SYKLCP" class="box no-header sin-nada">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233SYJOXT" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233SYJOXT&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Hay observatorios dedicados a recoger la intensidad de los terremotos, laboratorios con instrumentos capaces de medir la intensidad del sonido que percibe el oído humano, observatorios astronómicos con avanzados telescopios que captan la débil luminosidad de las estrellas más lejanas... Pero nosotros podemos desarrollar todas estas actividades a la vez, gracias a una herramienta muy particular: <b>la función logarítmica</b>.</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517SZFUFR" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Función logarítmica</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233XKSFQZ" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233XKSFQZ&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="15" style="width: 100.029%; background-color: #d3fada;">
+<tbody>
+<tr>
+<td style="width: 99.9119%;">Las <span style="font-weight: bolder; color: #007632;">funciones logarítmicas</span> son funciones del tipo \(f(x)=\operatorname{log}_a(x)\), donde \(a\) es un número real positivo \((a&gt;0)\) y distinto de \(1\) \((a\neq 1)\). \[\color{green}{\boldsymbol{f(x)=\operatorname{log}_a(x), \quad a\in \mathds{R}^+ -\{1\}}} \]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="20260310100517OWYNXQ" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233MYUVOO" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233MYUVOO&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Vemos en la definición y como su propio nombre indica, que esta noción de función se basa en el logaritmo, luego deberíamos repasar este concepto y sus propiedades.</p>
+<div class="exe-fx exe-carousel">
+<h2><br></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/1.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2><br></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_02.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2><br></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_03.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2><br></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_04.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_05.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_06.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_07.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_08.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_09.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_10.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_11.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_12.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_13.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_14.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<h2></h2>
+<p><img src="../content/resources/20260306202233MYUVOO/Logarithmic_Power_Pgina_15.jpg" width="688" height="384" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+</div>
+<h2></h2><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517JFEXMO" class="box caja-morada boton-morado sin-copa">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_completa.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Completa</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260307183648355O62" class="idevice_node complete" data-idevice-path="../idevices/complete/" data-idevice-type="complete">
+<div class="completa-IDevice"><div class="game-evaluation-ids js-hidden" data-id="20260307183648355O62" data-evaluationb="false" data-evaluationid="20260306202233BGWLKU"></div><div class="completa-feedback-game"></div><div class="completa-instructions"><p>Manipulemos la siguiente escena de Geogebra para descubrir las principales características de la función logarítmica:</p>
+<p style="text-align: center;"><iframe width="415" height="338" style="border: 0px;" scrolling="no" src="https://www.geogebra.org/material/iframe/id/b6nrh7DJ/width/415/height/338/border/888888/rc/false/ai/false/sdz/true/smb/false/stb/false/stbh/true/ld/false/sri/true/at/auto" data-mce-fragment="1"></iframe></p></div><div class="completa-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DF%F3%FC%FB%E2%E7%FE%F7%FF%FD%E1%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F7%E1%F1%F7%FC%F3%B2%F6%F7%B2%D5%F7%FD%F5%F7%F0%E0%F3%B2%E2%F3%E0%F3%B2%F6%F7%E1%F1%E7%F0%E0%FB%E0%B2%FE%F3%E1%B2%E2%E0%FB%FC%F1%FB%E2%F3%FE%F7%E1%B2%F1%F3%E0%F3%F1%E6%F7%E0%7F%E1%E6%FB%F1%F3%E1%B2%F6%F7%B2%FE%F3%B2%F4%E7%FC%F1%FBa%FC%B2%FE%FD%F5%F3%E0%7F%E6%FF%FB%F1%F3%A8%AE%BD%E2%AC%CE%FC%AE%E2%B2%E1%E6%EB%FE%F7%AF%CE%B0%E6%F7%EA%E6%BF%F3%FE%FB%F5%FC%A8%B2%F1%F7%FC%E6%F7%E0%A9%CE%B0%AC%AE%FB%F4%E0%F3%FF%F7%B2%E5%FB%F6%E6%FA%AF%CE%B0%A6%A3%A7%CE%B0%B2%FA%F7%FB%F5%FA%E6%AF%CE%B0%A1%A1%AA%CE%B0%B2%E1%E6%EB%FE%F7%AF%CE%B0%F0%FD%E0%F6%F7%E0%A8%B2%A2%E2%EA%A9%CE%B0%B2%E1%F1%E0%FD%FE%FE%FB%FC%F5%AF%CE%B0%FC%FD%CE%B0%B2%E1%E0%F1%AF%CE%B0%FA%E6%E6%E2%E1%A8%BD%BD%E5%E5%E5%BC%F5%F7%FD%F5%F7%F0%E0%F3%BC%FD%E0%F5%BD%FF%F3%E6%F7%E0%FB%F3%FE%BD%FB%F4%E0%F3%FF%F7%BD%FB%F6%BD%F0%A4%FC%E0%FA%A5%D6%D8%BD%E5%FB%F6%E6%FA%BD%A6%A3%A7%BD%FA%F7%FB%F5%FA%E6%BD%A1%A1%AA%BD%F0%FD%E0%F6%F7%E0%BD%AA%AA%AA%AA%AA%AA%BD%E0%F1%BD%F4%F3%FE%E1%F7%BD%F3%FB%BD%F4%F3%FE%E1%F7%BD%E1%F6%E8%BD%E6%E0%E7%F7%BD%E1%FF%F0%BD%F4%F3%FE%E1%F7%BD%E1%E6%F0%BD%F4%F3%FE%E1%F7%BD%E1%E6%F0%FA%BD%E6%E0%E7%F7%BD%FE%F6%BD%F4%F3%FE%E1%F7%BD%E1%E0%FB%BD%E6%E0%E7%F7%BD%F3%E6%BD%F3%E7%E6%FD%CE%B0%B2%F6%F3%E6%F3%BF%FF%F1%F7%BF%F4%E0%F3%F5%FF%F7%FC%E6%AF%CE%B0%A3%CE%B0%AC%AE%BD%FB%F4%E0%F3%FF%F7%AC%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%C6%F7%EA%E6%B0%A8%B0%B7%A1%D1%E7%FE%B7%A1%D7%B7%A2%D3%B7%A1%D1%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%D7%FE%B7%A0%A2%D2%D2%F6%FD%FF%FB%FC%FB%FD%D2%D2%B7%A0%A2%F6%F7%B7%A0%A2%FE%F3%B7%A0%A2%F4%E7%FC%F1%FB%B7%D4%A1%FC%B7%A0%A2%FE%FD%F5%F3%E0%B7%D7%D6%E6%FF%FB%F1%F3%B7%A0%A2%F7%E1%B7%A0%A2%B7%A7%D1%B7%A0%AA%B7%A0%AA%A2%B7%A0%D1%B9%B7%A7%D1%FB%FC%F4%E6%EB%B7%A0%AB%B7%A7%D1%B7%A0%AB%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%DE%F3%B7%A0%A2%F4%E7%FC%F1%FB%B7%D4%A1%FC%B7%A0%A2%FE%FD%F5%F3%E0%FB%E6%FF%FD%B7%A0%A2%E1%FB%F7%FF%E2%E0%F7%B7%A0%A2%E2%F3%E1%F3%B7%A0%A2%E2%FD%E0%B7%A0%A2%FE%FD%E1%B7%A0%A2%E2%E7%FC%E6%FD%E1%B7%A0%A2%B7%A0%AA%D2%D2%A3%D2%D2%B7%A0%D1%D2%D2%A2%D2%D2%B7%A0%AB%B7%A0%A2%EB%B7%A0%A2%B7%A0%AA%B7%A7%D1%B7%A0%AA%F3%B7%A7%D1%B7%A0%AB%B7%A0%D1%D2%D2%A3%D2%D2%B7%A0%AB%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%C1%FB%B7%A0%A2%B7%A7%D1%B7%A0%AA%F3%B7%A0%A4%F5%E6%B7%A1%D0%A3%B7%A7%D1%B7%A0%AB%B7%A0%D1%B7%A0%A2%FE%F3%B7%A0%A2%F4%E7%FC%F1%FB%B7%D4%A1%FC%B7%A0%A2%F7%E1%B7%A0%A2%D2%D2%F1%E0%F7%F1%FB%F7%FC%E6%F7%D2%D2%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%C1%FB%B7%A0%A2%B7%A7%D1%B7%A0%AA%F3%B7%A0%A4%FE%E6%B7%A1%D0%A3%B7%A7%D1%B7%A0%AB%B7%A0%A2%FE%F3%B7%A0%A2%F4%E7%FC%F1%FB%B7%D4%A1%FC%B7%A0%A2%F7%E1%B7%A0%A2%D2%D2%F6%F7%F1%E0%F7%F1%FB%F7%FC%E6%F7%D2%D2%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A1%D7%C6%FB%F7%FC%F7%B7%A0%A2%E7%FC%F3%B7%A0%A2%F3%E1%B7%D7%D6%FC%E6%FD%E6%F3%B7%A0%A2%E4%F7%E0%E6%FB%F1%F3%FE%B7%A0%A2%F7%FC%B7%A0%A2%D2%D2%EA%B7%A1%D6%A2%D2%D2%BC%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%FE%FB%B7%A1%D7%B7%A2%D3%B7%A1%D1%BD%E7%FE%B7%A1%D7%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%F7%E1%E6%E0%FB%F1%E6%D1%FA%F7%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%C1%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E5%FD%E0%F6%E1%D7%E0%E0%FD%E0%E1%B0%A8%B0%B0%BE%B0%F3%E6%E6%F7%FF%E2%E1%DC%E7%FF%F0%F7%E0%B0%A8%A3%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D7%E0%E0%FD%E0%B0%A8%A0%A2%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%DE%FB%FF%FB%E6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A0%A2%A0%A4%A2%A1%A2%A4%A0%A2%A0%A0%A1%A1%D0%D5%C5%DE%D9%C7%B0%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%F4%FD%FC%E6%D1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%FB%F6%B0%A8%B0%A0%A2%A0%A4%A2%A1%A2%A5%A3%AA%A1%A4%A6%AA%A1%A7%A7%DD%A4%A0%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%E8%F1%F3%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F7%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%C1%FD%FE%E7%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C6%E0%EB%B0%A8%B03%C2%E0%E7%F7%F0%F3%B2%FD%E6%E0%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%C1%F1%FD%E0%F7%B0%A8%B0%DA%F3%E1%B2%E6%F7%FC%FB%F6%FD%B2%B7%E1%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%F6%B2%F7%E0%E0%FD%E0%F7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%C6%FB%FF%F7%B0%A8%B0%D7%FE%B2%E6%FB%F7%FF%E2%FD%B2%FA%F3%B2%F4%FB%FC%F3%FE%FB%E8%F3%F6%FD%BC%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%D7%FC%F6%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%FE%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%EF%EF</div><div class="completa-text-game js-hidden"><ul>
+<li>
+<p>El @@dominio@@ de la función logarítmica es \((0,+\infty)\).</p>
+</li>
+<li>
+<p>La función logaritmo siempre pasa por los puntos (@@1@@,@@0@@) y (\(a\),@@1@@).</p>
+</li>
+<li>
+<p>Si \(a>1\), la función es @@creciente@@.</p>
+</li>
+<li>
+<p>Si \(a<1\) la función es @@decreciente@@.</p>
+</li>
+<li>
+<p>Tiene una asíntota vertical en @@x=0@@.</p>
+</li>
+</ul></div><div class="cmpt-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>
+</div>
+</div>
+</article><article id="20260310100517PHJQAQ" class="box caja-roja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/bidio.gif" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Vídeo</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233MXVEGZ" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233MXVEGZ&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Las cosas se ponen serias, no siempre podemos percibir la belleza de la unión de Naturaleza y Matemáticas, a veces la realidad es más macabra. Estas son las dos caras de una misma moneda: <a href="https://www.youtube.com/watch?v=bqeoxucgGIo" target="_blank" id="link_0" rel="noopener" title=""><img src="../content/resources/20260306202233MXVEGZ/yutube.png" width="47" height="48" alt="" style="vertical-align: text-top;"></a></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517BOJNTJ" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_casopractico.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Caso práctico</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260307185322144Q1L" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260307185322144Q1L&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La escala de Richter, por la que se miden la intensidad de los terremotos obedece en una de sus formas de expresarse a la siguiente función logarítmica: \[M=0.67\operatorname{log}(0.37E)+1.46\]donde \(E\) es la energía del Seismo en kw/hora, y \(\operatorname{log}\) representa el logaritmo en base \(10\) (es decir, logaritmo decimal).</p>
+<p>La magnitud \(M\) de la escala Richter, se clasifica de la siguiente manera:</p>
+<div style="border: 2px solid #000dff; border-radius: 15px; overflow: hidden; margin: 20px auto; width: 60%; box-shadow: 2px 2px 10px rgba(0,0,0,0.1);">
+<table style="width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; background-color: #ffffff;">
+<tbody>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right; width: 30%; border-bottom: 2px solid #ffffff;">Menos de 3.5</td>
+<td style="padding: 15px; color: #000dff; border-bottom: 1px solid #000dff;">Generalmente no se siente, pero es registrado.</td>
+</tr>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right; border-bottom: 2px solid #ffffff;">3.5-5.4</td>
+<td style="padding: 15px; color: #000dff; border-bottom: 1px solid #000dff;">A menudo se siente, pero sólo causa daños menores.</td>
+</tr>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right; border-bottom: 2px solid #ffffff;">5.5-6.0</td>
+<td style="padding: 15px; color: #000dff; border-bottom: 1px solid #000dff;">Ocasiona daños ligeros a edificios.</td>
+</tr>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right; border-bottom: 2px solid #ffffff;">6.1-6.9</td>
+<td style="padding: 15px; color: #000dff; border-bottom: 1px solid #000dff;">Puede ocasionar daños severos en áreas muy pobladas.</td>
+</tr>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right; border-bottom: 2px solid #ffffff;">7.0-7.9</td>
+<td style="padding: 15px; color: #000dff; border-bottom: 1px solid #000dff;">Terremoto mayor. Causa graves daños.</td>
+</tr>
+<tr>
+<td style="padding: 15px; background-color: #000dff; color: #ffffff; font-weight: bold; text-align: right;">8 o mayor</td>
+<td style="padding: 15px; color: #000dff;">Gran terremoto. Destrucción total a comunidades cercanas.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Esta escala es "abierta", de modo que no hay un límite máximo teórico, salvo el dado por la energía total acumulada en cada placa, lo que sería una limitación de la Tierra y no de la Escala. A continuación, puedes ver un mapa de las zonas más "conflictivas" en la Península.</p>
+<p><img src="../content/resources/20260307185322144Q1L/Sismicidad.jpg" width="881" height="630" alt="" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p><br></p>
+<p>Si en la provincia de Granada, se registró un terremoto de<span>&nbsp;</span><span style="color: #212529; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; font-size: 16px;">\(8117274\) </span><span style="color: #212529; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; font-size: 16px;">kw/h:&nbsp;</span></p>
+<p><span></span></p>
+<ol>
+<li>¿Cuál es su magnitud en la escala de Richter?</li>
+<li>¿Qué efectos causa en el medio y en la población?</li>
+</ol>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación">
+            </div>
+            <div class="feedback js-feedback js-hidden"><ol>
+<li>Calculamos el valor de la función anterior en \(8117274\): \[M=0,67·\operatorname{log}(0,37·8117274)+1,46\approx 5,8\] </li>
+<li>Este terremoto podría ocasionar daños ligeros en algunos edificios</li>
+</ol></div><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517KUXOPZ" class="box caja-postit">
+<header class="box-head no-icon">
+<h1 class="box-title">Curiosidad</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233MTGIHK" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233MTGIHK&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Los logaritmos están presentes en la Naturaleza a través de la espiral logarítmica. Pero... ¿puede ser una espiral una función? Podemos anticipar que no, pero para dar una explicación quizás debamos repasar la noción de relación funcional entre dos variables.</p>
+<p style="text-align: center;"><img src="../content/resources/20260306202233MTGIHK/espiral.jpg" height="168" width="240" style="display: block; margin-left: auto; margin-right: auto;"></p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517JOTGCU" class="box caja-naranja">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/buho.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Aprende a usar tu calculadora</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233EIMXMK" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233EIMXMK&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Todas las calculadoras científicas disponen de teclas específicas para calcular el logaritmo.</p>
+<table align="left" border="0" cellpadding="10">
+<tbody>
+<tr>
+<td><img src="../content/resources/20260306202233EIMXMK/log.JPG" height="46" width="67"></td>
+</tr>
+</tbody>
+</table>
+<p>Por ejemplo, una tecla similar a la de la imagen izquierda, nos permite calcular el logaritmo en cualquier base de un número. Para ello, debemos pulsar la tecla, después la base, y a continuación el número. Es decir, si queremos saber el <span style="color: #e67e23;"><span style="font-size: 15pt;"><strong><span style="font-family: 'times new roman', times, serif;">log<sub>3</sub>81</span></strong></span></span>, pulsamos la tecla <span style="color: #e67e23;"><b>logaritmo</b></span>, después \(3\), a continuación \(81\), y la calculadora nos devolverá el número \(4\).</p>
+<p>&nbsp;</p>
+<p>Para los logaritmos en bases \(10\) y \(e\), las calculadoras suelen tener unas teclas específicas. En las dos imágenes siguientes aparecen representadas dichas teclas.</p>
+<table align="center" border="0" cellpadding="10" style="width: 32.3084%;">
+<tbody>
+<tr>
+<td align="center" style="width: 49.2875%; text-align: center; border: 0px none #000000;"><img src="../content/resources/20260306202233EIMXMK/log10.JPG" height="46" width="67"></td>
+<td align="center" style="width: 50.6694%; text-align: center; border: 0px none #000000;"><img src="../content/resources/20260306202233EIMXMK/ln.JPG" height="46" width="68"></td>
+</tr>
+<tr>
+<td align="center" style="width: 49.2875%; text-align: center; border: 0px none #000000;">
+<p><span style="color: #e67e23;"><b>logaritmo decimal</b></span></p>
+<p>base \(10\)</p>
+</td>
+<td align="center" style="width: 50.6694%; text-align: center; border: 0px none #000000;">
+<p><span style="color: #e67e23;"><b>logaritmo neperiano</b></span></p>
+<p>base \(e\)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/2-funciones-exponenciales.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/4-funciones-trigonometricas.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

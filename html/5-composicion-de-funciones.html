@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-20260310100517PGJZDE">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>5. Composición de funciones | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 1º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas I">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+<script>
+document.addEventListener('click', function(e) {
+    var v = e.target.closest('video.video-magico');
+    if (v) {
+        if (v.paused) v.play();
+        else v.pause();
+    }
+});
+</script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#20260310100517PGJZDE" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Análisis I: Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="no-ch">1. Introducción</a>
+</li>
+<li> <a href="../html/2-funciones-exponenciales.html" class="no-ch">2. Funciones exponenciales</a>
+</li>
+<li> <a href="../html/3-funciones-logaritmicas.html" class="no-ch">3. Funciones logarítmicas</a>
+</li>
+<li> <a href="../html/4-funciones-trigonometricas.html" class="no-ch">4. Funciones trigonométricas</a>
+</li>
+<li class="active"> <a href="../html/5-composicion-de-funciones.html" class="active no-ch">5. Composición de funciones</a>
+</li>
+<li> <a href="../html/6-funcion-inversa.html" class="no-ch">6. Función inversa</a>
+</li>
+<li> <a href="../html/resumen.html" class="no-ch">Resumen</a>
+</li>
+</ul>
+</nav><main id="20260310100517PGJZDE" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Funciones exponencial y logarítmica. Funciones trigonométricas. Composición de funciones</p></div>
+<div class="page-header"><h1 class="page-title">5. Composición de funciones</h1></div>
+</header><div id="page-content-20260310100517PGJZDE" class="page-content">
+<article id="20260310100517CTMATT" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233BZXHLF" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233BZXHLF&quot;}">
+<div class="exe-text-template">
+    <p>¿En qué tipo de laboratorio estaríamos si no hiciéramos mezclas o composiciones explosivas? Sabemos que el nuestro es algo particular pero... ¿qué ocurriría si hiciéramos una de estas "composiciones" con las funciones?</p>
+<p>Observemos la siguiente escena para hacernos una idea de la noción del concepto composición de funciones.</p>
+<p><video width="682" height="384" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%; cursor: pointer;" class="video-magico" loop="loop" muted="muted" playsinline="playsinline" poster="../content/resources/20260306202233BZXHLF/composicin_1.jpg">
+    <source src="../content/resources/20260306202233BZXHLF/copsicion.mp4" type="video/mp4" />
+  </video></p>
+</div>
+</div>
+</div>
+</article><article id="20260310100517RWRWHS" class="box lista-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_definicion.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Composición de funciones</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260306202233UYTTIG" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260306202233UYTTIG&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><table border="0" cellpadding="15" style="width: 99.9703%; background-color: #d3fada;">
+<tbody>
+<tr>
+<td style="width: 99.9703%;">
+<p style="text-align: justify;">Dadas dos funciones, \(f\) y \(g\), se llama <span style="color: #007932;"><strong>función compuesta de \(\boldsymbol{f}\) con \(\boldsymbol{g}\)</strong></span> a la función \((g \circ f)\) que cumple que: \[\color{green}{\boldsymbol{(g \circ f)(x)=g\left[f(x)\right]}}\]</p>
+<p style="text-align: justify;">La expresión \(g \circ f)(x)\)&nbsp;la leemos como \(f\) compuesta con \(g\) de \(x\). Para nombrarla comenzamos por la función que se encuentra a la derecha, más cerca de la \(x\), porque es la primera que actúa sobre esta variable.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Cuando vayamos a realizar la composición de varias funciones debemos tener presente:</p>
+<table border="0" cellpadding="15" style="width: 99.9703%; background-color: #edfcfc;">
+<tbody>
+<tr>
+<td style="width: 99.9703%;">
+<ul class:="" lista-azul="">
+<li><span style="font-weight: bolder; color: #0066cc;">El dominio:</span></li>
+</ul>
+<p style="padding-left: 40px;">No es que nosotros tengamos funciones que no se puedan componer unas con otras, pero sí tenemos puntos donde la composición no tiene sentido.</p>
+<ul>
+<li><span style="font-weight: bolder; color: #0066cc;">La composición de funciones en general no es conmutativa:</span></li>
+</ul>
+<p style="padding-left: 40px;">En nuestro caso, el orden de los factores sí altera el producto.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>En el siguiente ejercicio resuelto, puedes observar el porqué de estas dos advertencias...</p><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517TCOMIM" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio resuelto.</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="202603091101443224OY" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;202603091101443224OY&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Dadas las funciones \(f(x) = \dfrac{3x - 1}{2x + 3}\) y \(g(x) = 3x + 2\), realizar las composiciones \((f \circ g)(x)\) y \((g \circ f)(x)\)</p>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="w">
+            </div>
+            <div class="feedback js-feedback js-hidden"><div style="line-height: 1.6; font-family: sans-serif;">
+<h4>1.- Cálculo de \((f \circ g)(x)\)</h4>
+<div style="margin-bottom: 30px;">
+<p>Sustituimos la función \(g(x)\) en la variable \(x\) de la función \(f(x)\):\[(f \circ g)(x) = f(g(x)) = \dfrac{3(3x + 2) - 1}{2(3x + 2) + 3} = \dfrac{9x + 6 - 1}{6x + 4 + 3} = \dfrac{9x + 5}{6x + 7}\]</p>
+<p><strong>Dominio de \((f \circ g)(x)\):</strong></p>
+<p>Como es una función racional, el dominio son todos los números reales excepto aquellos que anulan el denominador:</p>
+<p style="text-align: center;">\(6x + 7 = 0 \implies x = -\dfrac{7}{6}\)</p>
+<p style="text-align: center;"><strong>\(Dom(f \circ g) = \mathds{R} - \{-\dfrac{7}{6}\}\)</strong></p>
+</div>
+<hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;" />
+<div style="margin-bottom: 30px;">
+<h4>2.- Cálculo de \((g \circ f)(x)\)</h4>
+<p>Sustituimos la función \(f(x)\) en la variable \(x\) de la función \(g(x)\):\[(g \circ f)(x) = g(f(x)) = 3\left( \dfrac{3x - 1}{2x + 3} \right) + 2\]</p>
+<p>Para simplificar, operamos buscando el denominador común:\[(g \circ f)(x) = \dfrac{9x - 3}{2x + 3} + \dfrac{2(2x + 3)}{2x + 3} = \dfrac{9x - 3 + 4x + 6}{2x + 3} = \dfrac{13x + 3}{2x + 3}\]</p>
+<p><strong>Dominio de \((g \circ f)(x)\):</strong></p>
+<p>El dominio está restringido por el denominador de la función original \(f(x)\) y de la función resultante:</p>
+<p style="text-align: center;">\(2x + 3 = 0 \implies x = -\dfrac{3}{2}\)</p>
+<p style="text-align: center;"><strong>\(Dom(g \circ f) = \mathds{R} - \{-\dfrac{3}{2}\}\)</strong></p>
+</div>
+</div></div><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article><article id="20260310100517GBTGVM" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio resuelto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="20260309132815652MRY" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;20260309132815652MRY&quot;}">
+<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><div id="ta83_10" class="block iDevice_content">
+<p>Un concesionario oficial de coches ofrece un descuento a los jóvenes menores de \(30\) años que adquieran un vehículo en sus dependencias. El importe de dicha ayuda está supeditado a los ingresos del comprador.</p>
+<p>La ayuda está dividida en tramos. Los tramos vienen definidos por la siguiente función:</p>
+<p>\[f(x) = \left\{ \begin{array}{ll r@{\;}l}<br>1 & \text{si } & & x \leq 1000 \\<br>2 & \text{si } & 1000 < & x \leq 2000 \\<br>3 & \text{si } & 2000 < & x \leq 3000 \\<br>\dots & \dots & \dots &<br>\end{array} \right.\]</p>
+<p>Una vez conocido el tramo, la cuantía de la ayuda se obtiene dividiendo \(800\) euros entre el número de tramo, es decir, si \(x\) es el tramo, la ayuda será: \[g(x)=\dfrac{800}{x}\]</p>
+Determina la función a trozos que nos da directamente la cuantía de la ayuda, conocido el sueldo de la persona.</div>
+<div id="taquesQuestion0b83" class="block iDevice_content">Observa que la función que estamos buscando no es más que la composición de \(f\) y \(g\), es decir \(g \circ f\).</div>
+            <div class="iDevice_buttons feedback-button js-required">
+                <input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación">
+            </div>
+            <div class="feedback js-feedback js-hidden"><p>Antes de dar la solución, veamos qué ocurre con un sueldo de \(1200\) euros.</p>
+<p>\(f(1200)=2 \) y \(g(2)=400\), por tanto si llamamos \(h=g \circ f, \quad h(1200)=400\).</p>
+<p>Si piensas un poco, te darás cuenta que la función h es:</p>
+<p>\[h(x) = \left\{ \begin{array}{ll r@{\;}l}<br />800 & \text{si } & & x \leq 1000 \\<br />400 & \text{si } & 1000 < & x \leq 2000 \\<br />266.67 & \text{si } & 2000 < & x \leq 3000 \\<br />\dots & \dots & \dots &<br />\end{array} \right.\]</p>
+<p> </p></div><p class="clearfix"></p></div>
+            </div></div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/4-funciones-trigonometricas.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/6-funcion-inversa.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
